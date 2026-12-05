@@ -27,6 +27,10 @@ Public legal pages, served by GitHub Pages from the root of `main`.
   (`https://orocoro.github.io/pubup/skizze/` and `/privacy.html`). The source
   is `Skizze/site/` in orocoro/04xPorj; copy it from there rather than editing
   here.
+- **Rushzzz**: support page and privacy policy (English and German) under
+  `rushzzz/` (`https://orocoro.github.io/pubup/rushzzz/` and `/privacy.html`).
+  The source is `Rushzzz/site/` in orocoro/04xPorj; copy it from there rather
+  than editing here.
 
 - **Numen**: support page and privacy policy (English and German) under
   `numen/` (`https://orocoro.github.io/pubup/numen/` and `/privacy.html`). The
