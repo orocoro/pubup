@@ -1,11 +1,23 @@
 {
   "version": 1,
-  "generated": "2026-12-14T04:46:08+00:00",
+  "generated": "2027-01-01T16:18:48+00:00",
   "flags": null,
   "files": {
     "public_services.json": {
       "sha256": "0d23f51bab590730192c77aa0bdddf7e2b80f89dbc99b511c005eceddb6ebb0e",
       "bytes": 1464580
+    },
+    "waste_zurich.json": {
+      "sha256": "fe544be5298c81ba016e8bef016f9c6538b486ec5bcbd74b4294ae871bd46091",
+      "bytes": 166818
+    },
+    "waste_basel.json": {
+      "sha256": "0eee9177c3444e5f095cd4223fb0e8cbbe129c822cb94f16ef7e0e4d7b5d47e4",
+      "bytes": 63496
+    },
+    "waste_stgallen.json": {
+      "sha256": "0ba7bce38d9f849d52693b81160375df433b92607bb1a23c0e2011af78543b0f",
+      "bytes": 35015
     }
   }
 }
